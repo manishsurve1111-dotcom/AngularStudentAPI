@@ -1,0 +1,22 @@
+<h2>Student Registration Form</h2>
+
+<form [formGroup]="registerForm" (ngSubmit)="onSubmit()">
+
+  <label>ID:</label><br>
+  <input type="number" formControlName="id" placeholder="ID"><br><br>
+
+  <label>Name:</label><br>
+  <input type="text" formControlName="name" placeholder="Name"><br><br>
+
+  <label>Email:</label><br>
+  <input type="email" formControlName="email" placeholder="Email"><br><br>
+
+  <label>Course:</label><br>
+  <input type="text" formControlName="course" placeholder="Course"><br><br>
+
+  <label>Fees:</label><br>
+  <input type="number" formControlName="fees" placeholder="Fees"><br><br>
+
+  <button type="submit">Register</button>
+
+</form>
